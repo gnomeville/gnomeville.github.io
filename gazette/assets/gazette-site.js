@@ -53,8 +53,11 @@ function seasonalMasthead(){
     setArt('url("'+oldHalloween+'")','The Gnomeville Gazette Halloween illustrated masthead');
     if(flourish){flourish.style.setProperty('display','block','important');flourish.style.setProperty('background-image','url("'+oldFlourish+'")','important');}
    },()=>showPermanent('linear-gradient(115deg,#261813,#5e3926,#2c211d)'));
+  }else if(season==='christmas'){
+   hideFlourish();
+   const christmasArt='/gazette/assets/gazette-christmas-masthead.webp';
+   useImage(christmasArt,()=>setArt('url("'+christmasArt+'")','The Gnomeville Gazette Christmas masthead with Santa gnome, reindeer flamingo, snow and colorful lights'),()=>showPermanent('linear-gradient(115deg,#261813,#5e3926,#2c211d)'));
   }else{
-   // Christmas remains on the permanent masthead until a separate approved background is published.
    showPermanent('linear-gradient(115deg,#261813,#5e3926,#2c211d)');
   }
  });
